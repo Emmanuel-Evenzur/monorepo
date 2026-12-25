@@ -326,11 +326,11 @@ java_library(
     visibility = ["//visibility:public"],
 )
 """,
-    sha256 = "562a0e87eb413a7dcad29ebc8d578f6f97503473943585b051c1398a58189b06",
-    strip_prefix = "TestParameterInjector-1.0",
+    sha256 = "86416146993ade49e4de6827d7466015ed30045d05bc216f5709d83b7fd3eac8",
+    strip_prefix = "TestParameterInjector-1.26",
     urls = [
-        "https://mirror.bazel.build/github.com/google/TestParameterInjector/archive/v1.0.tar.gz",
-        "https://github.com/google/TestParameterInjector/archive/v1.0.tar.gz",
+        "https://mirror.bazel.build/github.com/google/TestParameterInjector/archive/v1.26.tar.gz",
+        "https://github.com/google/TestParameterInjector/archive/v1.26.tar.gz",
     ],
 )
 
